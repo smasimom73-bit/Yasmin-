@@ -1,0 +1,104 @@
+/* إعدادات عامة */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f3f4f6;
+  color: #333;
+  margin: 0;
+  padding: 20px;
+}
+
+/* حاوية الـ CV الرئيسية */
+.cv {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* الهيدر والصورة الشخصية */
+header {
+  text-align: center;
+}
+
+.profile-img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #a855f7;
+  box-shadow: 0 4px 12px rgba(168, 85, 247, 0.2);
+  margin-bottom: 15px;
+}
+
+header h1 {
+  margin: 10px 0 5px;
+  color: #1f2937;
+  font-size: 28px;
+}
+
+.job-title {
+  color: #a855f7;
+  font-weight: 600;
+  font-size: 18px;
+  margin-top: 0;
+}
+
+/* خط الفاصل */
+hr {
+  border: none;
+  height: 1px;
+  background-color: #e5e7eb;
+  margin: 25px 0;
+}
+
+/* العناوين */
+h2 {
+  color: #4b5563;
+  font-size: 20px;
+  border-right: 4px solid #a855f7;
+  padding-right: 10px;
+  margin-bottom: 15px;
+}
+
+/* قائمة المهارات */
+.skills-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.skills-list li {
+  background: #f3e8ff;
+  color: #7e22ce;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* قسم الشهادات */
+.certificates {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.certificates img {
+  width: 230px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid #e5e7eb;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.certificates img:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(168, 85, 247, 0.25);
+  border-color: #a855f7;
+}

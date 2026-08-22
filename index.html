@@ -1,26 +1,55 @@
 <!DOCTYPE html>
-<html>
-   <head>
-    <title>My First Website</title>
-   </head>
-      <body>
-     <h1>My First Website</h1>   
-     <p>I am Learning HTML Course With Sprix</p>
-     <button> Start learning</button>
-     <a href="https://WWW.google.com">Open Website</a>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>السيرة الذاتية - ياسمين</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-     <h2>Sports I Love To Watch </h2>
-     <P>I Love to watch football and handball</P>
-     <h3>favourite videos</h3>
-     <button>see videos</button>
-     <h3>your favourite sport</h3>
-     <form>
-      <label for = "name">your name</label> 
-      <input type ="text" id="name"placeholder="Enter your name">
-        <label for="sport">your favourite sport</label>
-        <input type="text"id="sport" placeholder="Enter your favourite sport">        
-        <button type="submit">Submit</button>
-        
-        </form>
-      </body> 
+  <div class="cv">
+    <!-- الهيدر والصورة الشخصية -->
+    <header>
+      <img src="image1.jpeg" class="profile-img" alt="صورتي الشخصية">
+      <h1>ياسمين محمد شهاب الدين</h1>
+      <p class="job-title">مطبقة برمجيات / مطورة وب</p>
+    </header>
+
+    <hr>
+
+    <!-- نبذة عني -->
+    <section>
+      <h2>نبذة عني</h2>
+      <p>شغوفة بالبرمجة وتطوير المواقع، أمتلك مهارات في HTML و CSS و JavaScript، وأسعى دائماً لتطوير مهاراتي وبناء مشاريع مميزة.</p>
+    </section>
+
+    <hr>
+
+    <!-- المهارات -->
+    <!-- المهارات -->
+    <section>
+      <h2>المهارات</h2>
+      <ul class="skills-list">
+        <li>C# Development</li>
+        <li>HTML5 & CSS3</li>
+        <li>JavaScript (Level 3)</li>
+        <li>تنسيق وتصميم المواقع</li>
+      </ul>
+    </section>
+
+    <hr>
+
+    <!-- الشهادات -->
+    <section>
+      <h2>شهاداتي</h2>
+      <div class="certificates">
+        <img src="certificate1.jpeg" alt="الشهادة الأولى">
+        <img src="certificate2.jpeg" alt="الشهادة الثانية">
+        <img src="certificate3.jpeg" alt="الشهادة الثالثة">
+      </div>
+    </section>
+  </div>
+
+</body>
 </html>
